@@ -1,0 +1,11 @@
+@use '../base/variables';
+
+footer {
+  background: variables.$primary;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.95rem;
+  font-family: variables.$footer-font;
+  letter-spacing: 0.3px;
+}

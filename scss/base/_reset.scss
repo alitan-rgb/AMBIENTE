@@ -1,0 +1,48 @@
+html,
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+*, *::before, *::after {
+  box-sizing: inherit;
+}
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+
+  &.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+// Animación básica para imágenes
+@keyframes zoomSlide {
+  from {
+    opacity: 0;
+    transform: scale(0.8) translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.galeria .imagenes img {
+  opacity: 0;
+  animation: zoomSlide 0.8s ease-out forwards;
+}
+
+// Opcional: escalonar cada imagen con delay
+.galeria .imagenes img:nth-child(1) {
+  animation-delay: 0.2s;
+}
+.galeria .imagenes img:nth-child(2) {
+  animation-delay: 0.4s;
+}
+.galeria .imagenes img:nth-child(3) {
+  animation-delay: 0.6s;
+}

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Ambiente - Todo está conectado</title>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/style.css" />
+    </head>
+    <body>
+        <!-- Hero Section -->
+        <header class="hero">
+            <h1>🌍 Todo está conectado</h1>
+            <p>Nuestras acciones influyen en el equilibrio del planeta</p>
+            <img src="images/planetaaa.webp" alt="planeta con plantas" />
+        </header>
+
+        <!-- Idea Central -->
+        <section class="idea">
+            <h2 class="fade-in">Idea Central</h2>
+            <p>
+                El ambiente funciona como un sistema: suelo, aire, agua y seres
+                vivos están interrelacionados. Cuando uno se altera, los demás
+                también se ven afectados. Acciones cotidianas como tirar basura
+                o dejar una luz encendida tienen consecuencias.
+            </p>
+        </section>
+
+        <!-- Ejemplo Concreto -->
+        <section class="ejemplo">
+            <h2 class="fade-in">Ejemplo Concreto</h2>
+            <p>Una persona quema hojas y plásticos en su casa:</p>
+            <ul>
+                <li>El humo contamina la atmósfera liberando CO₂ y CO.</li>
+                <li>
+                    Las cenizas contaminan el suelo y afectan microorganismos.
+                </li>
+                <li>
+                    El viento dispersa partículas dañinas para humanos y
+                    animales.
+                </li>
+            </ul>
+            <img src="images/quema de basura.jpg" alt="quemadebasura" />
+        </section>
+
+        <!-- Soluciones Sostenibles -->
+        <section class="soluciones">
+            <h2 class="fade-in">🌱 Propuestas de mejora</h2>
+            <ul>
+                <li>
+                    Separar residuos reciclables y llevarlos a puntos verdes.
+                </li>
+                <li>Usar restos orgánicos para hacer compost.</li>
+                <li>Reducir consumo de plásticos y reutilizar envases.</li>
+            </ul>
+            <img src="images/compostaje.jpg" alt="compostaje" />
+        </section>
+
+        <!-- Galería Visual -->
+        <section class="galeria">
+            <h2 class="fade-in">Galería Ambiental</h2>
+            <div class="imagenes">
+                <img src="images/galeria1.jpg" alt="" />
+                <img src="images/galeria2.jpg" alt="" />
+                <img src="images/galeria3.jpg" alt="" />
+                <img src="images/galeria4.jpg" alt="" />
+                <img src="images/galeria5.jpg" alt="" />
+                <img src="images/galeria6.jpg" alt="" />
+                <img src="images/galeria7.jpg" alt="" />
+                <img src="images/galeria8.jpg" alt="" />
+            </div>
+        </section>
+
+        <!-- Mensaje Final -->
+        <section class="mensaje">
+            <h2>Para Reflexionar:</h2>
+            <p>
+                “Todo lo que hacemos deja una huella. Si cuidamos el suelo,
+                cuidamos el aire. Si reducimos residuos, ayudamos al clima.
+                Cuidar el planeta empieza con vos. 🌎💚”
+            </p>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>
+                Proyecto AMBIENTE - Alan Ramos, Nahuel Albornoz - Colegio San
+                Bernardo - 6A - Profesora Vanesa Petruzzi
+            </p>
+        </footer>
+        <script>
+            const observer = new IntersectionObserver(
+                (entries) => {
+                    entries.forEach((entry) => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add("visible");
+                            observer.unobserve(entry.target); // opcional: solo una vez
+                        }
+                    });
+                },
+                {
+                    threshold: 0.3,
+                }
+            );
+
+            document.querySelectorAll("h2.fade-in").forEach((h2) => {
+                observer.observe(h2);
+            });
+        </script>
+
+    </body>
+</html>

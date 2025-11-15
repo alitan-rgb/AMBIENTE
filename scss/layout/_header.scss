@@ -1,0 +1,140 @@
+@use '../base/variables';
+
+body {
+  font-family: variables.$font-stack;
+  font-size: 16px;
+  background: variables.$bg-light;
+  color: #333;
+  line-height: 1.6;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+// Hero
+.hero {
+  background: linear-gradient(135deg, variables.$primary, variables.$accent);
+  color: white;
+  text-align: center;
+  padding: 4rem 2rem;
+
+  h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    animation: fadeUp 1s ease-out;
+  }
+
+  p {
+    font-size: 1.3rem;
+    animation: fadeUp 1.3s ease-out;
+  }
+
+  img {
+    max-width: 220px;
+    margin-top: 1.5rem;
+    border-radius: 50%;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+    animation: fadeUp 1.6s ease-out;
+  }
+}
+
+// Secciones generales
+section {
+  padding: 3rem 2rem;
+  text-align: center;
+  background-color: variables.$bg-light;
+
+  h2 {
+    color: variables.$primary;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    position: relative;
+
+    &::after {
+      content: '';
+      display: block;
+      width: 80px;
+      height: 4px;
+      background: variables.$accent;
+      margin: 0.75rem auto;
+      border-radius: 2px;
+    }
+  }
+
+  p, ul {
+    max-width: 720px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+    line-height: 1.7;
+  }
+
+  ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 1rem;
+
+    li {
+      background: white;
+      margin: 0.75rem 0;
+      padding: 1rem;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      transition: all 0.3s ease;
+
+      &:hover {
+        transform: scale(1.03);
+        background: variables.$secondary;
+        color: white;
+      }
+    }
+  }
+
+  img {
+    max-width: 320px;
+    margin-top: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  }
+}
+
+// Galería
+.galeria {
+  background-color: white;
+  padding: 3rem 2rem;
+
+  .imagenes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+
+    img {
+      width: 260px;
+      border-radius: 12px;
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+
+      &:hover {
+        transform: scale(1.05);
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+      }
+    }
+  }
+}
+
+// Mensaje final
+.mensaje {
+  background: variables.$secondary;
+  color: white;
+  padding: 3rem 2rem;
+  font-size: 1.4rem;
+  border-top: 6px solid variables.$accent;
+  text-align: center;
+
+  p {
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.8;
+  }
+}
